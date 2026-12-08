@@ -1,5 +1,5 @@
 /* Offline cache for the encrypted trip page. Contains no trip data. */
-const CACHE_VERSION = "20261208161800";
+const CACHE_VERSION = "20261208170322";
 const CACHE = "china-trip-" + CACHE_VERSION;
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
